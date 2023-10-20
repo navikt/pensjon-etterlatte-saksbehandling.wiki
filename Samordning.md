@@ -1,4 +1,8 @@
 # Testscenarier for hentVedtak Samordning
+Følgende personer kan kontaktes om test:
+* Generelt helge.janbu@nav.no
+* Oppretting av TP-forhold på testidenter liv.inger.oyen@nav.no
+
 
 ## Scenario 1 - 1 periode, OMS > 0
 Identer som kan benyttes
