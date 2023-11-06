@@ -7,6 +7,7 @@ Følgende personer kan kontaktes om test:
 ## Scenario 1 - 1 periode, OMS > 0
 Identer som kan benyttes
 * 18896197254
+  * TP-ordninger: [3010, 3200, 3620, 3820, 3910, 4160] 
 
 ## Scenario 2 - 1 periode, OMS = 0
 Identer som kan benyttes
