@@ -21,7 +21,7 @@ Identer som kan benyttes
 
 ## Scenario 4 - Flere perioder, OMS > 0, deretter opphør
 Identer som kan benyttes
-* TBA
+* 30837298772
 
 ## Scenario 5 - Flere perioder, OMS > 0, deretter OMS = 0
 Identer som kan benyttes
