@@ -25,6 +25,6 @@ Identer som kan benyttes
 
 ## Scenario 5 - Flere perioder, OMS > 0, deretter OMS = 0
 Identer som kan benyttes
-* TBA
+* 28866497550
 
 
