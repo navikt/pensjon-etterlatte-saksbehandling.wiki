@@ -17,7 +17,7 @@ Identer som kan benyttes
 
 ## Scenario 3 - Flere perioder, OMS > 0, netto < brutto
 Identer som kan benyttes
-* TBA
+* 05828098499
 
 ## Scenario 4 - Flere perioder, OMS > 0, deretter opphør
 Identer som kan benyttes
