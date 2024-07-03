@@ -1,3 +1,5 @@
+Følgende gjelder [Gjennys samordningstjeneste](https://github.com/navikt/pensjon-etterlatte-saksbehandling/blob/main/apps/etterlatte-samordning-vedtak/README.md)
+
 # Testscenarier for hentVedtak Samordning
 Følgende personer kan kontaktes om test:
 * Generelt helge.janbu@nav.no
